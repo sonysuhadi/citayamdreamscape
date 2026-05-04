@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Citayam Dreamscape</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #050816;
+      color: white;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .hero-overlay {
+      background: linear-gradient(120deg, rgba(0,0,0,0.85), rgba(0,0,0,0.2));
+    }
+
+    .card {
+      transition: 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .nav-blur {
+      backdrop-filter: blur(12px);
+      background: rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="fixed w-full z-50 nav-blur">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <img src="assets/logo.jpg" alt="logo" class="h-9 w-9 rounded-full object-cover">
+    </a>
+
+    <nav class="hidden md:flex gap-6">
+      <a href="#home" class="hover:text-green-400">Home</a>
+      <a href="#about" class="hover:text-green-400">About</a>
+      <a href="#experience" class="hover:text-green-400">Experience</a>
+      <a href="#booking" class="hover:text-green-400">Booking</a>
+      <a href="#contact" class="hover:text-green-400">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="h-screen flex items-center justify-center relative bg-cover bg-center"
+style="background-image:url('https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2025/07/Citayam-Tenant-1024x576.webp?tr=q-70,c-at_max,w-1000,h-600');">
+
+<div class="absolute inset-0 hero-overlay"></div>
+
+<div class="text-center z-10 reveal">
+  <h1 class="text-5xl md:text-7xl font-bold mb-4">Citayam Dreamscape</h1>
+  <p class="text-gray-300 mb-6">Wisata modern, aesthetic, dan keluarga friendly</p>
+  <a href="#booking" class="bg-green-500 px-6 py-3 rounded-full font-semibold hover:bg-green-600">
+    Book Now
+  </a>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 max-w-6xl mx-auto px-4 reveal">
+  <h2 class="text-3xl font-bold mb-6">Tentang Kami</h2>
+
+  <div class="text-gray-300 leading-relaxed space-y-5">
+
+    <p>
+      <b>Citayam Dreamscape</b> merupakan destinasi wisata keluarga dengan konsep <i>outdoor–indoor hybrid</i> yang berlokasi di Citayam, Bogor. Tempat ini dirancang untuk memberikan pengalaman rekreasi yang aman, nyaman, dan menyenangkan untuk semua kalangan, terutama keluarga dengan anak kecil.
+    </p>
+
+    <p>
+      Sejak viral pada Juni 2025, Citayam Dreamscape dikenal sebagai salah satu <b>hidden gem Jabodetabek</b> karena menawarkan berbagai aktivitas mulai dari edukasi, bermain, hingga spot foto bergaya modern dan estetik ala Eropa.
+    </p>
+
+    <p>
+      Pengunjung dapat menikmati suasana hijau yang asri, area bermain anak yang aman, serta berbagai wahana seru yang terus dikembangkan hingga awal 2026 agar pengalaman wisata tidak membosankan.
+    </p>
+
+    <p>
+      Konsep utama tempat ini adalah menggabungkan <b>rekreasi, edukasi, dan relaksasi</b> dalam satu lokasi, sehingga cocok untuk liburan keluarga, rombongan sekolah, maupun sekadar bersantai di akhir pekan.
+    </p>
+
+    <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+      <p><b>Lokasi:</b> Jl. Kitong, Sasak Panjang, Tajur Halang, Kabupaten Bogor (dekat Depok & Cibinong)</p>
+      <p><b>Akses:</b> ±30–45 menit dari Jakarta via tol</p>
+      <p><b>Patokan:</b> Dekat Tugu Macan (±10 menit ke lokasi)</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="py-24 bg-black/40">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <h2 class="text-3xl font-bold mb-3 reveal">Experience</h2>
+    <p class="text-gray-400 mb-10 reveal">Rasakan berbagai wahana dan spot terbaik di Citayam Dreamscape</p>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- CARD 1 -->
+      <div class="group glass rounded-2xl overflow-hidden card reveal">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnzyrNnqkGbJrh3ippl_cTKU5I2GZZjcgJMxYl-uHsrnxaj1pNjWk1XrUAv8lfcHm_XXLaBHM7KcdY8UpZ-yOQzkPRI0SHaFWqCQJbEKjn8SkdF-M0wOftP6dpdw_1FTDSBnxY6-_NZPG-iDJ3CYDuCFBKZXfD0j65H2oLGoXCs93jHhYWtbHAGX5xPFKp/s2160/1000231171.webp" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+          <h3 class="absolute bottom-3 left-4 text-xl font-bold">Mini Zoo</h3>
+        </div>
+        <div class="p-5">
+          <p class="text-gray-400">
+            Interaksi langsung dengan hewan seperti kelinci, kambing etawa, burung, hingga domba merino.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="group glass rounded-2xl overflow-hidden card reveal">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2025/07/Citayam-Wahana-Anak-1024x576.webp?tr=q-70,c-at_max,w-1000,h-600" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+          <h3 class="absolute bottom-3 left-4 text-xl font-bold">Playground Indoor</h3>
+        </div>
+        <div class="p-5">
+          <p class="text-gray-400">
+            Area bermain anak lengkap dengan trampolin, mandi bola, seluncuran raksasa, dan rumah balon.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="group glass rounded-2xl overflow-hidden card reveal">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPwtt_y3P9Fxz0iqPxLojO6meAES5bN4uc5jN7FLbXvMsUE3WCE284DVARKBBQIBtQKFDue-WdxRgBjiwcC7DB2mGT3TkKFEzHN7XfoST-wJ77aFD4_Lk0C34iUzJqVHBBXf2Tugsg50b5tdZiaDd3ek9xyawSWJepJwNxsAHFW4m6SlY4TSzHEmXbSihE/s2160/1000231172.webp" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+          <h3 class="absolute bottom-3 left-4 text-xl font-bold">Indoor Lounge</h3>
+        </div>
+        <div class="p-5">
+          <p class="text-gray-400">
+            Tempat santai modern dengan suasana cozy, cocok untuk istirahat dan bersantai keluarga.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<!-- BOOKING PREMIUM -->
+<section id="booking" class="py-24 max-w-6xl mx-auto px-4 reveal">
+
+  <h2 class="text-3xl font-bold mb-8">Booking Tiket</h2>
+
+  <div class="grid md:grid-cols-2 gap-8">
+
+    <!-- FORM -->
+    <div class="glass p-8 rounded-3xl border border-white/10">
+
+      <h3 class="text-xl font-semibold mb-6">Detail Booking</h3>
+
+      <label class="block text-sm text-gray-300">Tanggal Kunjungan</label>
+      <input type="date"
+        class="w-full p-3 mt-2 mb-5 bg-black/40 border border-white/10 rounded-xl focus:outline-none focus:border-green-400">
+
+      <label class="block text-sm text-gray-300">Tipe Hari</label>
+      <select id="type"
+        class="w-full p-3 mt-2 mb-5 bg-black/40 border border-white/10 rounded-xl focus:outline-none focus:border-green-400">
+        <option value="weekday">Weekday - Rp 30.000</option>
+        <option value="weekend">Weekend - Rp 40.000</option>
+      </select>
+
+      <label class="block text-sm text-gray-300">Jumlah Tiket</label>
+
+      <div class="flex mt-2 mb-6">
+        <button onclick="changeQty(-1)" class="px-4 bg-white/10 rounded-l-xl hover:bg-white/20">-</button>
+        <input id="qty" type="number" value="0" min="0"
+          class="w-full text-center bg-black/40 border-y border-white/10">
+        <button onclick="changeQty(1)" class="px-4 bg-white/10 rounded-r-xl hover:bg-white/20">+</button>
+      </div>
+
+      <button onclick="calc()"
+        class="w-full bg-gradient-to-r from-green-400 to-green-600 py-3 rounded-xl font-bold hover:scale-[1.02] transition">
+        Hitung Total
+      </button>
+
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="glass p-8 rounded-3xl border border-white/10">
+
+      <h3 class="text-xl font-semibold mb-6">Ringkasan Pesanan</h3>
+
+      <div class="space-y-4 text-gray-300">
+
+        <div class="flex justify-between">
+          <span>Harga Tiket</span>
+          <span id="price">Rp 30.000</span>
+        </div>
+
+        <div class="flex justify-between">
+          <span>Jumlah</span>
+          <span id="qtyText">1</span>
+        </div>
+
+        <div class="border-t border-white/10 pt-4 flex justify-between text-lg font-bold">
+          <span>Total</span>
+          <span id="result">Rp 40.000</span>
+        </div>
+
+      </div>
+
+      <button
+        class="mt-8 w-full bg-blue-500 py-3 rounded-xl font-bold hover:bg-blue-600 transition">
+        Lanjut Pembayaran
+      </button>
+
+      <p class="text-xs text-gray-500 mt-3 text-center">
+        *Harga sudah termasuk akses semua wahana
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="py-24 bg-black/40 reveal">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-8">Testimoni</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="glass p-6 rounded-xl">
+        "Tempatnya aesthetic banget, cocok buat keluarga!"
+      </div>
+
+      <div class="glass p-6 rounded-xl">
+        "Booking gampang dan suasananya nyaman."
+      </div>
+
+      <div class="glass p-6 rounded-xl">
+        "Spot foto terbaik di sekitar Citayam!"
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 max-w-6xl mx-auto px-4 reveal">
+  <h2 class="text-3xl font-bold mb-6">Contact</h2>
+
+  <div class="space-y-2 text-gray-300">
+    <p>📍 Citayam, Jawa Barat</p>
+    <p>📞 0822-5377-2366</p>
+
+    <p>
+      📸 Instagram: 
+      <a href="https://www.instagram.com/citayamdreamscape?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="text-pink-400 hover:text-pink-300 underline">
+        @citayamdreamscape
+      </a>
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-6 text-gray-500">
+  © 2026 Citayam Dreamscape
+</footer>
+
+<script>
+function calc() {
+  let type = document.getElementById('type').value;
+  let qty = document.getElementById('qty').value;
+
+  let price = type === 'weekday' ? 30000 : 40000;
+  let total = price * qty;
+
+  document.getElementById('result').innerText =
+    "Total: Rp " + total.toLocaleString('id-ID');
+}
+
+// scroll reveal
+window.addEventListener('scroll', () => {
+  document.querySelectorAll('.reveal').forEach(el => {
+    let top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      el.classList.add('active');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
+
+<script>
+function changeQty(val){
+  let qty = document.getElementById('qty');
+  let newVal = parseInt(qty.value) + val;
+
+  // minimal 0
+  qty.value = Math.max(0, newVal);
+  calc();
+}
+
+function calc(){
+  let type = document.getElementById('type').value;
+  let qty = parseInt(document.getElementById('qty').value);
+
+  // kalau kosong / NaN → 0
+  if (isNaN(qty)) qty = 0;
+
+  let price = type === 'weekday' ? 30000 : 40000;
+  let total = price * qty;
+
+  document.getElementById('price').innerText =
+    "Rp " + price.toLocaleString('id-ID');
+
+  document.getElementById('qtyText').innerText = qty;
+
+  document.getElementById('result').innerText =
+    "Rp " + total.toLocaleString('id-ID');
+}
+</script>
